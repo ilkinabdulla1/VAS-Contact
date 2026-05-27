@@ -1,0 +1,183 @@
+.chat-page {
+  .chat-page-body {
+    .row {
+      // Left part
+      .left-col {
+        padding: 0;
+        background-color: #373a58;
+        border-top-left-radius: 10px;
+        border-bottom-left-radius: 10px;
+        height: 85vh;
+        overflow-y: auto;
+        @media (max-width:750px) {
+          display: none;
+        }
+        .line {
+          width: 100%;
+          height: 1px;
+          margin: 1vh 0;
+          background-color: #fff;
+        }
+        .search-bar-chat {
+          width: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          // container klasi oldugu ucun ayri ayri yazdiqki x-oxu isitqametinde tesir elemesin
+          padding-top: 2vh;
+          padding-bottom: 2vh;
+          // i-tag
+          .user-icon {
+            width: 10%;
+            width: max-content;
+            font-size: 30px;
+            color: #fff;
+          }
+
+          .input-group {
+            border: 1px solid #fff;
+            width: 85%;
+            padding: 2px 0;
+            cursor: pointer;
+            border-radius: 20px;
+            span {
+              border-top-left-radius: 10px;
+              border-bottom-left-radius: 10px;
+              border: none !important;
+              background: none;
+              color: #fff;
+            }
+            input {
+              background: none;
+              border: none;
+              color: #fff;
+              &:focus {
+                border: none;
+                box-shadow: none;
+              }
+              &::placeholder {
+                color: #fff;
+              }
+            }
+          }
+        }
+        .container {
+          h5 {
+            padding: 2vh 0;
+            color: #64cff6;
+            margin: 0;
+          }
+
+          .user-message-bar {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            // container klasi oldugu ucun ayri ayri yazdiqki x-oxu isitqametinde tesir elemesin
+            padding-top: 1vh;
+            padding-bottom: 1vh;
+            // i-tag
+            .user-icon {
+              width: 10%;
+              width: max-content;
+              font-size: 30px;
+              color: #fff;
+            }
+            
+            .message-box {
+              width: 85%;
+              // background-color: red;
+              display: flex;
+              justify-content: space-between;
+              .text-info {
+                width: 75%;
+                p {
+                  padding: 0;
+                  margin: 0;
+                }
+                .user-name {
+                  color: #fff;
+                }
+                .message-text {
+                  color: #dadada;
+                }
+              }
+              // p tag
+              .date-info {
+                width: 22%;
+                margin: 0;
+                padding: 0;
+                font-size: 15px;
+                color: #ea8f95;
+              }
+            }
+            #user-info-shown-only{
+                .text-info{
+                    width: 100%;
+                }
+            }
+          }
+        }
+      }
+      // Righgt part
+      .right-col {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #30334e;
+        height: 85vh;
+        overflow-y: auto;
+        .chat-empty-info{
+            width: 30%;
+            text-align: center;
+            img{
+                width: 100%;
+            }
+
+            button{
+                margin: 3vh 0 0 1vh;
+                background-color: #78dbff;
+                padding: 3px 10px;
+                border: none;
+                color: #fff;
+                border-radius: 10px;
+            }
+        }
+        // Right Col
+        @media (max-width:750px) {
+          width: 100%;
+          padding: 2vh;
+          // height: 75vh;
+          // overflow-y: auto;
+        }
+      }
+    }
+  }
+  // Modal
+  .modal-content{
+    background-color: #30334e;
+  }
+  .modal-body{
+    // Contacts col-4 -> col-12 asagida
+    .left-col{
+      width: 100%;
+      display: block !important;
+    }
+  }
+  #chat-contacts-btn{
+    margin: 2vh 0;
+    border: 1px solid #fff;
+    background-color: #30334e;
+    width: max-content;
+    display: block;
+    @media (max-width:750px) {
+      display: block;
+    }
+    @media (min-width:751px) {
+      display: none;
+    }
+}
+}
+.btn-close{
+  z-index: 200;
+}

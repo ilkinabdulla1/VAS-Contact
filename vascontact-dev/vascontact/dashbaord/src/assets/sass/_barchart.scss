@@ -1,0 +1,26 @@
+
+
+.bar_chart{
+    border-radius: 20px;
+    color: #fff;
+    padding: 20px;
+    min-height: 407px !important;
+    @media (max-width:768px) {
+    min-height:auto !important;
+        
+    }
+
+    .select{
+        width: 100px;
+        padding: 0px 10px 0px 10px;
+        border-radius: 45px;
+        background-color: transparent;
+        color: #fff;
+        &:focus{
+            outline: none;
+        }
+        option{
+            background-color: rgb(163, 163, 163)
+        }
+    }
+}

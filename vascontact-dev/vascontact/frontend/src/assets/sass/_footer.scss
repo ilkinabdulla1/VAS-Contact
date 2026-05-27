@@ -1,0 +1,31 @@
+footer{
+    .whatsapp-icon{
+        position: fixed;
+        bottom: 0;
+    }
+    background-color: $vgrey;
+    .logo{
+        &::after{
+            content: "";
+            display: block;
+            height: 2px;
+            background-color: #000;
+            width: 100%;
+            margin-top:50px ;
+        }
+    }
+    h4{
+        font-weight: bolder;
+    }
+    .card{
+        background-color: $vblue;
+        *{
+            color: #fff;
+        }
+    }
+    ul{
+        li{
+            font-weight: bolder;
+        }
+    }
+}

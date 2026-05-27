@@ -1,0 +1,119 @@
+const {
+  BannerModel,
+  validateBanner,
+  validateBannerUpdate,
+} = require("../model/banner");
+const AppError = require("../utils/appError");
+const catchAsync = require("../utils/catchAsync");
+const deleteUploads = require("../utils/deleteUploads");
+const { resizeImage } = require("../utils/imageProsessing");
+const url = require("url");
+
+exports.getAllBanner = catchAsync(async (req, res, next) => {
+  const banner = await BannerModel.find().select("-__v");
+
+  res.status(200).json({
+    status: "success",
+    result: banner.length,
+    data: banner,
+  });
+});
+
+exports.getBanner = catchAsync(async (req, res, next) => {
+  const banner = await BannerModel.findById(req.params.id).select("-__v");
+
+  if (!banner) {
+    return next(new AppError("No such banner found with that Id!", 404));
+  }
+
+  res.status(200).json({
+    status: "success",
+    data: banner,
+  });
+});
+
+exports.createBanner = catchAsync(async (req, res, next) => {
+  (async () => await resizeImage(req))();
+  const { error } = validateBanner(req.body);
+
+  const image = req.body.image || [];
+
+  if (error) {
+    image.map((img) => {
+      const imageUrlPathname = url.parse(img).pathname;
+      setTimeout(() => {
+        deleteUploads(imageUrlPathname);
+      }, 5000);
+    });
+    res.status(400).send(error.details[0].message);
+    return;
+  }
+
+  const newBanner = await BannerModel.create(req.body);
+
+  res.status(200).json({
+    status: "success",
+    banner: newBanner,
+  });
+});
+
+
+exports.updateBanner = catchAsync(async(req,res,next)=> {
+    (async () => await resizeImage(req))();
+  
+    const {error} = validateBannerUpdate(req.body);
+  
+    if(error){
+        const image = req.body.image;
+        image.map((img) => {
+            const imageUrlPathname = url.parse(img).pathname;
+            setTimeout(() => {
+                deleteUploads(imageUrlPathname);
+            },5000)
+        })
+        res.status(400).send(error.details[0].message);
+        return
+    }
+  
+    const banner = await BannerModel.findById({_id: req.params.id})
+  
+    if(!banner) {
+        return next(new AppError("No banner found with that ID", 400))
+    }
+  
+    const oldImage = banner?.image[0] || []
+  
+    if(Array.isArray(req.body.image)) {
+        const imageUrlPathname = url.parse(oldImage).pathname;
+        deleteUploads(imageUrlPathname)
+    }
+    
+  
+    const newBanner = await BannerModel.findByIdAndUpdate(req.params.id, req.body,{
+        new: true,
+        runValidators:true,
+    })
+  
+    res.status(200).json({
+        status:"success",
+        newBanner
+    })
+  })
+    
+  exports.deleteBanner = catchAsync(async (req, res, next) => {
+    const banner = await BannerModel.findByIdAndDelete(req.params.id);
+  
+    if (!banner) {
+      return next(new AppError("No banner found with that id", 400));
+    }
+  
+    const image = banner.image[0];
+  
+    const imageUrlPathname = url.parse(image).pathname;
+    deleteUploads(imageUrlPathname);
+  
+    res.status(204).json({
+      status: "success",
+      data: null,
+    });
+  });

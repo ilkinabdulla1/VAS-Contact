@@ -1,0 +1,10 @@
+.gallery{
+    .top-intro{
+        background-image: url('https://cdn.vascontact.com/img/gallery-top.png');
+    }
+    img{
+        width: 100%;
+        object-fit:contain ;
+        border-radius: 10px !important;
+    }
+}

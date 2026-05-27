@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting to Payment...</title>
+</head>
+<body>
+  <h3>Redirecting to secure payment page...</h3>
+
+  <form id="payform" action="<%= url %>" method="POST">
+    <% orderFieldOrder.forEach(function(key) { %>
+      <input type="hidden" name="<%= key %>" value="<%= fields[key] %>">
+    <% }); %>
+
+    <noscript>
+      <p>JavaScript is disabled. Please click below to continue:</p>
+      <button type="submit">Continue</button>
+    </noscript>
+  </form>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      document.getElementById("payform").submit();
+    });
+  </script>
+</body>
+</html>

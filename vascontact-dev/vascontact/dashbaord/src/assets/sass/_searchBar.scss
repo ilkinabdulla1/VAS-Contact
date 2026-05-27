@@ -1,0 +1,425 @@
+.top-search-main {
+  // height: 10vh;
+  // padding-bottom: 3vh;
+  background-color: transparent !important;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  // background-color: red !important;
+  justify-content: space-between !important;
+
+  .logo-main {
+    position: relative;
+
+    .btn-open {
+      position: absolute;
+      right: -20px;
+      top: 45%;
+      background-image: none;
+      box-shadow: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+
+  .search_modal_box {
+    width: 50%;
+
+    @media (max-width: 768px) {
+      width: 90%;
+    }
+
+    #search_btn {
+      background-color: #fff;
+      width: 100%;
+    }
+
+    .modal {
+      width: 100% !important;
+
+      .btn-close {
+        background-image: none !important;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+
+        .btn_close_icon-is {
+          color: #fff;
+        }
+      }
+
+      .modal-dialog {
+        transform: translateX(-13%);
+
+        .modal-content {
+          background-color: #30334e;
+          width: 650px !important;
+          border-radius: 30px !important;
+
+          @media (max-width: 768px) {
+            width: auto !important;
+            transform: translate(13%) !important;
+          }
+        }
+      }
+
+      .search_icons-is {
+        background-color: #787efe;
+        color: #fff;
+        cursor: pointer;
+        border: 0 !important;
+
+        @media (max-width: 768px) {
+          padding: 10px !important;
+        }
+      }
+
+      .search_input-is {
+        background-color: #93aafd;
+        color: #fff;
+
+        &::placeholder {
+          color: #fff;
+        }
+
+        @media (max-width: 768px) {
+          padding: 0 8px !important;
+        }
+      }
+
+      .fast_search-is {
+        border: 1px solid #869be7;
+        display: inline;
+        color: #fff;
+        background-color: #282a42;
+      }
+    }
+
+    .recent_search-is {
+      .recent_search_box-is {
+        border: 1px solid #869be7;
+        background-color: #282a42;
+
+        .recent_close_icon-is {
+          color: #fff;
+        }
+      }
+    }
+
+    .modal_footer-is {
+      border-top: 2px solid #43496f;
+
+      .search_btn-is {
+        background-color: #282a42;
+        color: #859ae6;
+      }
+
+      .clear_btn-is {
+        background-color: #859ae6;
+        color: #fff;
+      }
+    }
+  }
+
+  .voice-search-box {
+    margin-left: 2vh;
+
+    .voice-search-btn {
+      width: 35px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 35px;
+      border-radius: 50%;
+      background: none;
+      // border: 1px solid #fff;
+      border: none !important;
+      color: #fff;
+      transition: 0.3s;
+      background-color: #fff;
+      color: #93aafd;
+    }
+  }
+
+  .user-tools-container {
+    display: flex;
+
+    .user-tool-item {
+      cursor: pointer;
+
+      @media (max-width:1024px) {
+        transform: translateX(0) !important;
+      }
+
+      .tool-btn {
+        margin: 0 3px;
+        color: #fff;
+        font-size: 18px;
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        &:hover {
+          background-color: #fff;
+          color: #282a42;
+          border: 1px solid #282a42;
+        }
+      }
+    }
+
+    // user info popup
+    .user-tool-item {
+      position: relative;
+
+      // User pop up
+      .hover-box-container {
+        width: max-content;
+        z-index: 3;
+        overflow-y: hidden;
+        transition: 1s;
+        height: 0px;
+        right: 0;
+        top: 40px;
+        border-radius: 10px;
+        position: absolute;
+        cursor: initial;
+        color: #fff;
+
+        .hover-box {
+          width: max-content;
+          background-color: #282a42;
+          border-radius: 8px;
+
+
+          //
+          .user-info-box {
+            padding: 1.5vh 3.5vh;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+
+            i {
+              font-size: 30px;
+            }
+
+            .user-text {
+              padding-left: 15px;
+              padding-right: 7vh;
+              display: flex;
+              flex-direction: column;
+              align-items: flex-start;
+
+              p {
+                font-size: 13px;
+                margin: 0;
+                padding: 0;
+              }
+
+              span {
+                font-size: 12px;
+              }
+            }
+          }
+
+          // straight line
+          .line {
+            padding: 0;
+            margin: 2px 0;
+            width: 100%;
+            height: 1px;
+            background-color: #fff;
+          }
+
+          //
+          .user-services {
+            margin: 3px 0;
+          }
+
+          // logout button box and user-services
+          .service-item {
+            padding: 3px 3.5vh;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+
+            i {
+              font-size: 13px;
+            }
+
+            span {
+              margin-left: 5px;
+              font-size: 15px;
+            }
+
+            &:hover {
+              span {
+                text-decoration: underline;
+              }
+            }
+          }
+
+          .logout-box {
+            color: #ff3b3b;
+            padding-bottom: 6px;
+          }
+
+          //
+        }
+      }
+
+      &:hover {
+        .hover-box-container-user {
+          border: 1px solid #fff;
+          height: 88px;
+        }
+
+        .hover-box-container-notfications {
+          border: 1px solid #fff;
+          height: 170px;
+        }
+      }
+
+      // Notfication popup made from user popup
+      .hover-box-container-notfications {
+     
+
+        h5 {
+          padding: 10px 20px !important;
+          
+        }
+
+        .hover-box {
+          width: 100%;
+          height:170px;
+        }
+
+        .user-status {
+          display: flex;
+          flex-direction: column;
+
+          span {
+            margin: 2px 0;
+            font-size: 10px;
+            text-align: center;
+            border-radius: 10px;
+            padding: 1px 3px;
+          }
+
+          .register-frequency {
+            background-color: rgba($color: rgb(93, 255, 93), $alpha: 0.5);
+          }
+
+          .register-date {
+            color: #f2de72;
+          }
+        }
+
+        .read-notfications-btn-box {
+
+          padding: 7px 0 15px 0;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+
+          button {
+            background-color: #787efe;
+            border: none;
+            border-radius: 10px;
+            color: #fff;
+            padding: 2px 5px;
+           margin-bottom: 15px;
+           width:160px;
+            font-size: 15px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.top-search-main {
+  @media (max-width: 769px) {
+    justify-content: center;
+
+    .input-container-main {
+      width: 100%;
+    }
+
+    .user-tools-container {
+      padding: 4vh 0 0 0;
+      width: 100%;
+      position: relative;
+      justify-content: space-around;
+
+      .user-tool-item {
+        position: relative;
+      }
+
+      .user-tool-item-notfications {
+        position: static;
+
+        .hover-box-container-notfications {
+          left: 0;
+          top: 55px;
+        }
+      }
+    }
+  }
+}
+
+// Mode btn
+#mode-btn-box {
+  position: relative;
+
+  i {
+    transition: 0.5s;
+
+    &:hover {
+      background: none;
+      border: 1px solid #fff;
+      color: #fff;
+    }
+  }
+
+  .fa-sun {
+    // color: orange;
+    position: absolute;
+    top: 0;
+  }
+
+  .deactive {
+    opacity: 0;
+  }
+
+  .active {
+    opacity: 1;
+  }
+}
+
+.search-results-box {
+  .element-box {
+    padding: 0.1vh 0;
+    border-radius: 20px;
+    margin: 1vh 0;
+    cursor: pointer;
+    transition: 0.3s;
+
+    span {
+      color: #93aafd;
+    }
+
+    &:hover {
+      background-color: #738ada;
+
+      span {
+        color: #fff;
+      }
+    }
+  }
+}

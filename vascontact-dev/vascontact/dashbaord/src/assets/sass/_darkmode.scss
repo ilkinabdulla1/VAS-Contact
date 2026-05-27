@@ -1,0 +1,47 @@
+.dark {
+  background-color: #282A42;
+  transition: 250ms;
+  font-family: 'Inter', sans-serif;
+.offcanvas{
+background-color: #282A42 !important;
+}
+  // Half Dougtnut
+  .halfdoughnt{
+    box-shadow: 0px 7px 15px 0px rgba(0, 0, 0, 0.4);
+   }
+     //  Bar Chart
+  .bar_chart{
+    box-shadow: 0px 7px 15px 0px rgba(0, 0, 0, 0.4);
+  }
+   // Pie Chart Samir Component 
+   .pie_chart-is{
+    box-shadow: 0px 7px 15px 0px rgba(0, 0, 0, 0.4);
+    color: #fff;
+  }
+  .doughnut_box-is {
+    box-shadow: 0px 7px 15px 0px rgba(0, 0, 0, 0.4);
+  }    
+  header{
+    h6{
+        color: #fff;
+    }
+    h1{
+      color: #fff;
+    }
+    ul{
+     
+        li{
+          color: #fff;
+        }
+    }
+    .hr{
+      color: #fff;
+    }
+}
+#ordersh2{
+  color: #fff !important;
+}
+.free_input_eror{
+  color: #fff !important;
+}
+}

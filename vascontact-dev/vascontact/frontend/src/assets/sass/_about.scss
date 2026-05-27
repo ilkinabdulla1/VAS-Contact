@@ -1,0 +1,75 @@
+.faq{
+    .top-intro{
+        background-image: url('https://www.searchenginejournal.com/wp-content/uploads/2018/09/25-of-the-Best-Examples-of-Effective-FAQ-Pages-1520x800.png');
+    }
+}
+
+.about{
+    .top-intro{
+        background-image: url('https://cdn.vascontact.com/img/about-top.png');
+    }
+    main{
+        background-color: #F2F7FF;
+        padding: 20px;
+        .text{
+            .left{
+                // position: relative;
+                // img:nth-child(1){
+                //     position: absolute;
+                //     top: 8%;
+                //     left: 27%;
+                //     z-index: 1;
+                // }
+                // img:nth-child(2){
+                //     position: absolute;
+                //     top: 5%;
+                //     right: -60px;
+                //     z-index: 0;
+                // }
+                // img:nth-child(3){
+                //     position: absolute;
+                //     bottom: 6%;
+                //     left: 159px;
+                //     z-index: 0;
+                // }
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .right{
+                background-color: $vblue;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column;
+                *{
+                    color: #fff;
+                }
+            }
+        }
+    }
+
+    .customer-count {
+        background-color: #f8f8f8;
+        h4 {
+          font-size: 40px;
+          font-weight: bolder;
+        }
+      }
+     .faq{
+        .accordion-button{
+                background-color: #fff !important;
+                color: $vblue;
+        }
+     }
+}
+
+@media (max-width:768px){
+    .about{
+        .text{
+            .left{
+                display: none;
+            }
+        }
+    }
+}

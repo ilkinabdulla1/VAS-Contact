@@ -1,0 +1,42 @@
+.service {
+  .top-intro {
+    background-image: url("https://cdn.vascontact.com/img/service-top.png");
+  }
+  .card {
+    height: auto;
+    padding: 20px;
+    border-radius: 30px;
+    transition: 0.5s;
+
+    .card-body {
+      transition: 0.5s;
+      border-radius: 10px;
+    }
+    img {
+      width: 90px;
+    }
+    &:hover {
+      box-shadow: 16px 18px 76px -43px rgba(0, 0, 0, 0.75);
+      .card-body {
+        background-color: $vblue;
+        * {
+          color: #fff;
+        }
+      }
+    }
+  }
+  .dark {
+    background-color: $vblue;
+    * {
+      color: #fff;
+    }
+  }
+}
+
+.get-service {
+  .top-intro {
+    background-image: url("https://cdn.vascontact.com/img/service-top.png");
+    background-size: cover;
+    background-position: center;
+  }
+}

@@ -1,0 +1,282 @@
+@import url('https://fonts.googleapis.com/css2?family=Catamaran:wght@300&family=Inter&display=swap');
+
+// .sidebar {
+//     .canvasContainer {
+//         // .offcanvas-backdrop.show {
+//         //     opacity: 0;
+//         // }
+
+   
+//     }
+// }
+// 
+
+.custom-side-bar-container{
+    background-color: #282A42 !important;
+    box-shadow: 5px 0px 30px 4px #13141f;
+    width: 17%;
+   
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    overflow-x: hidden;
+    transition: 1s;
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100%;
+    left: -100%;
+z-index: 99;
+
+
+@media (max-width:991px) and (min-width:500px) {
+    width: 50%;
+}
+
+@media (max-width:500px) and (min-width: 350px) {
+    width: 70%;
+}
+
+@media (max-width:350px) and (min-width:300px) {
+    width: 85%;
+}
+
+@media (max-width:300px) {
+    width: 93%;
+}
+  }
+
+  .custom-side-bar-open{
+    left: 0 !important;
+    top: 0 !important;
+    transition: 1s;
+
+  }
+
+
+.custom-side-bar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 3vh 0;
+    .btn-close {
+        background-image: none;
+        box-shadow: none;
+
+        .closeIcon {
+            color: #fff;
+            font-size: 20px;
+            font-weight: bold;
+
+            &:hover {
+                color: #fff;
+            }
+        }
+    }
+
+    .offcanvas-title {
+        font-weight: bold;
+        font-size: 25px;
+    }
+}
+
+
+.accordion {
+    .activeBg {
+        background-color: #6359E9 !important;
+    }
+    
+    .accordion-item {
+        background-color: transparent;
+        border: none !important;
+
+        .accordion-header {
+            border: none !important;
+
+            #btnDel::after {
+                display: none;
+            }
+
+            .accordion-button::after {
+                content: "\02C4";
+                background-image: none !important;
+
+            }
+
+            .accordion-button::after {
+                background-image: none;
+                position: absolute;
+                content: "\25B3";
+                font-size: 10px;
+                right: 0;
+                top: 12px;
+                color: #fff;
+            }
+
+            .accordion-button:not(.collapsed)::after {
+                background-image: none;
+                position: absolute;
+                content: "\25BD";
+                font-size: 10px;
+                right: 0;
+                top: 12px;
+                transform: none !important;
+            }
+
+            .accordion-button:not(.collapsed) {
+                box-shadow: none !important;
+            }
+
+            .accordion-button {
+                border-radius: 10px;
+                padding: 0.5vh 2.5vh;
+                background-color: #373951;
+
+                &:focus {
+                    box-shadow: none !important;
+                }
+
+                
+                .d-flex {
+                    .laptopIcon {
+                        font-size: 25px;
+                        color: #fff;
+                    }
+
+                    .iconp {
+                        color: #fff;
+                        font-weight: 600;
+                        transform: translateY(5px);
+                        font-size: 12px;
+                    }
+                    .iconp2 {
+                        color: #fff;
+                        // color: pink !important;
+                        font-weight: 600;
+                        transform: translateY(5px);
+                        // width: 100px;
+                        // margin-top: 25px !important;
+                        font-size: 11px;
+                    }
+                }
+            }
+
+            #activeColor {
+                .accordionBg {
+                    padding-left: 20px;
+                    border-radius: 10px;
+                    margin: 5px 0px 15px 0px;
+                    transition: 250ms;
+
+                    &:hover {
+                        background-color: #6359E9;
+                        cursor: pointer;
+
+                        .circleBox {
+                            background-color: #fff;
+
+                            &::before {
+                                background-color: #fff;
+                            }
+                        }
+
+                        a {
+                            color: #fff;
+                        }
+                    }
+                }
+
+                .activeBg {
+                    background-color: #6359E9 !important;
+
+                    .circleBox {
+                        background-color: #fff !important;
+
+                        &::before {
+                            background-color: #fff !important;
+                        }
+                    }
+
+                    a {
+                        color: #fff !important;
+                    }
+                }
+            }
+        }
+
+        .accordion-body {
+            padding-left: 0px;
+            padding-right: 0px;
+
+            .accordionBg {
+                padding-left: 20px;
+                border-radius: 10px;
+                margin: 5px 0px 15px 0px;
+                transition: 250ms;
+
+                &:hover {
+                    background-color: #6359E9;
+                    cursor: pointer;
+
+                    .circleBox {
+                        background-color: #fff;
+
+                        &::before {
+                            background-color: #fff;
+                        }
+                    }
+
+                    a {
+                        color: #fff;
+                    }
+                }
+            }
+
+            .activeBg {
+                background-color: #6359E9 !important;
+
+                .circleBox {
+                    background-color: #fff !important;
+
+                    &::before {
+                        background-color: #fff !important;
+                    }
+                }
+
+                a {
+                    color: #fff !important;
+                }
+            }
+
+            .d-flex {
+                .circleBox {
+                    transform: translateY(20px);
+                    width: 25px;
+                    height: 3px;
+                    background-color: #fff;
+
+                    &:before {
+                        position: absolute;
+                        // top: 0;
+                        bottom: -6px;
+                        right: 0;
+                        content: "";
+                        width: 15px;
+                        height: 15px;
+                        background-color: #fff;
+                        border-radius: 50%;
+                    }
+                }
+
+                a {
+                    text-decoration: none;
+                    color: #fff;
+                    font-weight: 600;
+                    line-height: 40px;
+                    font-size: 0.8rem;
+                    font-family: 'Inter', sans-serif;
+                }
+            }
+
+        }
+    }
+}

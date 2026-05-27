@@ -1,0 +1,78 @@
+.row {
+  margin: 0;
+}
+body {
+  background-color: #E8E8E8;
+}
+.dark{
+  background-color: #030303;
+}
+.dashboard {
+  .container-fluid {
+    margin-top: 2.5vh;
+    margin-bottom: 2.5vh;
+    //Left part
+    // .logo-main {
+    //   height: 10vh;
+    //   display: flex;      
+    // }
+    .left-part-main {
+      width: 100%;
+    }
+    //Right-part
+    .top-search-main{
+        height: auto;
+        background-color: #fff;
+    }
+    .right-part-main{
+      margin-top: 3vh;
+        width: 100%;
+    }
+  }
+}
+
+.logo-img{
+  width: 80px;
+  height: 80px;
+  // background-color: red;
+  background-image: url('../images/wls-nobg-darkmode.png');
+  background-size: cover;
+}
+
+.empty-list{
+  width: 100%;
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  .empty-text{
+    padding: 2vh 0;
+    color: #6FFFC2;
+  }
+  button{
+    margin: 2vh 0;
+    padding: 8px 15px;
+    background-color: #6359E9;
+    border: none;
+    font-weight: bolder;
+    font-family: sans-serif;
+    color: #fff;
+    &:hover{
+      background-color: #373951;
+      color: #fff;
+    }
+  }
+}
+
+.dark{
+  .api-information-text{
+    color: #fff;
+  }
+}
+
+.light{
+  .api-information-text{
+    color: #030303;
+  }
+}

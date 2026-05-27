@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Catamaran:wght@300&family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import 'main';
+@import 'searchBar';
+@import 'infocards';
+@import 'payment';
+@import 'chatPage';
+@import "sidebar"  ;
+@import "doughnut" ;
+@import 'home';
+@import "barchart";
+@import "darkmode" ;
+@import "lightmode" ;
+@import 'table';
+@import 'formPages';
+@import 'loginPage';
+@import 'addProduct';
+@import 'blog';
+/* ===== Scrollbar CSS ===== */
+  /* Firefox */
+ 
+  
+  * {
+    scrollbar-width: auto;
+    scrollbar-color: #8f54a0 #ffffff;
+  }
+
+  /* Chrome, Edge, and Safari */
+  *::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: #ffffff;
+    border-radius: 10px;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: #43be83 !important;
+    border-radius: 10px;
+    // border: 3px solid #ffffff;
+  }
+
+  .swal2-confirm:focus{
+    box-shadow: none !important;
+  }
+
+  div:where(.swal2-container) button:where(.swal2-styled).swal2-confirm{
+    background-color: #000 !important;
+    color: #43be83 !important;
+  }
+
+  // .myclass{
+  //   background-color: red !important;
+  // }

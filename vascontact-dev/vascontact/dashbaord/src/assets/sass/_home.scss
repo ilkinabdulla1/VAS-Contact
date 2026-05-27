@@ -1,0 +1,233 @@
+.doughnut_box-is {
+
+    box-shadow: 0px 0px 50px 0px rgba(0, 0, 0, 0.2);
+    border-radius: 15px;
+    color: #fff !important;
+    height: 550px !important;
+    padding: 15px !important;
+
+    .doughnut-is {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        canvas {
+            height: 260px !important;
+            width: 260px !important;
+        }
+
+
+    }
+
+
+    ul {
+        margin-top: 30px;
+        padding: 0;
+        padding-right:20px ;
+        height: 130px;
+        overflow: hidden;
+        overflow-y: scroll;
+
+
+        li:nth-child(1) {
+            h6 {
+                span {
+                    background-color: #787EFF;
+                }
+            }
+        }
+
+        li:nth-child(2) {
+            h6 {
+                span {
+                    background-color: #EA8F95;
+                }
+            }
+        }
+
+        li:nth-child(3) {
+            h6 {
+                span {
+                    background-color: #FFE974,
+                    ;
+                }
+            }
+        }
+
+        li:nth-child(4) {
+            h6 {
+                span {
+                    background-color: #43BE83;
+                }
+            }
+        }
+
+        li {
+            display: flex;
+            justify-content: space-between;
+            margin: 0 !important;
+            margin-top: 15px !important;
+
+            h6 {
+                margin: 0;
+                display: flex;
+                align-items: center;
+
+                span {
+                    display: block;
+                    width: 10px;
+                    height: 10px;
+                    border-radius: 50%;
+                    margin-right: 10px;
+                    background-color: aqua;
+                }
+            }
+
+            p {
+                margin: 0;
+            }
+        }
+
+    }
+}
+
+
+
+
+
+
+.pie_chart-is {
+    min-height: 407px !important;
+
+    border-radius: 15px;
+    padding: 20px !important;
+
+   
+    canvas {
+        min-height: 240px !important;
+        width:240px !important;
+        padding: 20px !important;
+      
+
+        @media (max-width:1440px) {
+            min-height: 180px !important;
+            width:180px !important;
+            padding:10px !important;
+        
+        }
+
+    }
+
+    #pie_legend-is {
+        display: flex;
+        justify-content: center;
+
+        @media (max-width:768px) {
+            display: flex;
+            flex-wrap: wrap;
+            
+        }
+       
+
+        ul {
+            margin: 0 !important;
+
+            li:nth-child(1) {
+                span {
+                    background-color: rgb(255, 99, 132);
+                }
+            }
+
+            li:nth-child(2) {
+                span {
+                    background-color: rgb(255, 233, 116);
+                }
+            }
+
+            li:nth-child(3) {
+                span {
+                    background-color: rgb(100, 207, 246);
+                }
+            }
+
+            li:nth-child(4) {
+                span {
+                    background-color: rgb(67, 190, 131);
+                }
+            }
+
+            margin-top:30px;
+            margin-left: 30px;
+
+            li {
+                display: flex;
+                align-items: center;
+                margin-top: 10px;
+
+                h6 {
+                    min-width: 70px;
+                    margin: 0 !important;
+                }
+
+                span {
+                    width: 10px;
+                    height: 10px;
+                    border-radius: 50%;
+                    margin-right: 10px;
+
+                    display: block;
+                }
+
+                p {
+                    margin: 0 10px;
+                    min-width: 70px !important;
+
+                }
+            }
+        }
+    }
+
+    #pie_select-is {
+        width: 100px;
+        height: 30px !important;
+        background: rgb(101, 99, 234);
+        background: linear-gradient(360deg, rgba(101, 99, 234, 1) 7%, rgba(100, 179, 243, 1) 67%);
+        border-radius: 15px;
+        padding: 0px 10px;
+        color: #fff;
+        border: 0 !important;
+
+        &:focus {
+            outline: none !important;
+        }
+
+        option {
+            background-color: #eee;
+            color: #000;
+        }
+    }
+}
+
+header{
+    h6{
+        font-weight: 550;
+        font-size: 18px;
+    }
+    ul{
+        li{
+            line-height: 30px;
+            font-family: sans-serif;
+            font-size: 16px;
+            font-weight: 550;
+        }
+    }
+}
+
+@media (max-width:768px){
+        header{
+            h6{
+                text-align: center;
+                padding: 20px 0;
+            }
+        }
+}

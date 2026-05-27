@@ -1,0 +1,588 @@
+.light {
+  background-color: #e8e8e8;
+  transition: 250ms;
+  font-family: "Inter", sans-serif !important;
+
+  //Logo
+  .logo-img {
+    width: 80px;
+    height: 80px;
+    background-image: url("../images/wls-nobg-whitemode.png");
+    background-size: cover;
+  }
+
+  .btn-close{
+    svg{
+      color: #000 !important;
+    }
+  }
+
+  //
+  // Search bar
+  .top-search-main {
+    .btn-open {
+      svg {
+        color: #000 !important;
+      }
+    }
+
+    .search_modal_box {
+      border-radius: 10px;
+
+      #search_btn {
+        color: #000 !important;
+        border-color: #000 !important;
+      }
+
+      .voice-search-box {
+        .voice-search-btn {
+          background-color: #fff;
+          color: #93AAFD;
+          // &:hover{
+          //   border: none;
+          //   background-color: #6359e9;
+          //   color: #fff;
+          // }
+        }
+      }
+    }
+  }
+
+  //
+  // Half Dougtnut Chart
+  .halfdoughnt {
+    box-shadow: 0px 5px 15px 0px rgba(92, 92, 92, 0.4);
+    background-color: #fff;
+
+    h5 {
+      color: #000;
+    }
+  }
+
+  //  Bar Chart
+  .bar_chart {
+    color: #000;
+    background-color: #fff;
+    box-shadow: 0px 7px 15px 0px rgba(0, 0, 0, 0.4);
+
+    .select {
+      color: #000;
+      border: 1px solid rgb(221, 221, 221);
+
+      option {
+        background-color: #fff;
+      }
+    }
+  }
+
+  // Doughnut Chart Samir Component
+  .doughnut_box-is {
+    box-shadow: 0px 5px 15px 0px rgba(92, 92, 92, 0.4);
+    background-color: #fff;
+
+    h5 {
+      color: #000;
+    }
+
+    ul {
+      li {
+        h6 {
+          color: #000;
+        }
+
+        p {
+          color: #000;
+        }
+      }
+    }
+  }
+
+  // Pie Chart Samir Component
+  .pie_chart-is {
+    box-shadow: 0px 5px 15px 0px rgba(92, 92, 92, 0.4);
+    background-color: #fff;
+    color: #000;
+  }
+
+  // Side Bar Start
+ 
+  
+      // .offcanvas-backdrop.show {
+      //   opacity: 0;
+      // }
+
+      .custom-side-bar-container {
+        background-color: #e8e8e8 !important;
+        box-shadow: 0px 5px 15px 0px rgba(92, 92, 92, 0.4);
+
+        .offcanvas-header {
+          .btn-close {
+            .closeIcon {
+              color: #000 !important;
+
+              &:hover {
+                color: #fff;
+              }
+            }
+          }
+        }
+
+       
+
+        .custom-side-bar-body {
+          .accordion {
+            .accordion-item {
+              .accordion-header {
+
+                #activeColor {
+                  .accordionBg {
+                    &:hover {
+                      background-color: #8c84ff !important;
+                    }
+                  }
+        
+                  .activeBg {
+                    background-color: #8c84ff !important;
+                  }
+                }
+
+                .accordion-button::after {
+                  color: #fff;
+                }
+
+                .accordion-button {
+                  background-color: #6359e9;
+
+                  .d-flex {
+                    .laptopIcon {
+                      font-size: 25px;
+                      color: #fff;
+                    }
+
+                    .iconp {
+                      color: #fff;
+                      font-weight: 600;
+                      transform: translateY(5px);
+                      font-size: 12px;
+                    }
+                  }
+                }
+              }
+
+              .accordion-body {
+                .accordionBg {
+                  .circleBox {
+                    background-color: #6359e9 !important;
+
+                    &::before {
+                      background-color: #6359e9 !important;
+                    }
+                  }
+
+                  &:hover {
+                    background-color: #8c84ff;
+                    cursor: pointer;
+
+                    .circleBox {
+                      background-color: #fff !important;
+
+                      &::before {
+                        background-color: #fff !important;
+                      }
+                    }
+
+                    a {
+                      color: #fff;
+                    }
+                  }
+                }
+
+                .activeBg {
+                  background-color: #8c84ff !important;
+
+                  .circleBox {
+                    background-color: #fff !important;
+
+                    &::before {
+                      background-color: #fff !important;
+                    }
+                  }
+
+                  a {
+                    color: #fff !important;
+                  }
+                }
+
+                .d-flex {
+                  .circleBox {
+                    background-color: #fff;
+
+                    &:before {
+                      background-color: #fff;
+                    }
+                  }
+
+                  a {
+                    color: #000;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+  
+  
+
+  //Side Bar End
+  //
+  // Search Bar   Start
+  .top-search-main {
+
+    // #search_btn {
+    //   // border: 1px solid #000 !important;
+    //   color: #000 !important;
+    // }
+    .search_modal_box {
+      .modal {
+        .modal-dialog {
+          .modal-content {
+            background-color: #fff;
+
+            .modal-header {
+              h1 {
+                color: #000 !important;
+              }
+
+              .btn-close {
+                .btn_close_icon-is {
+                  color: #000;
+                }
+              }
+            }
+
+          }
+        }
+
+        // .search_icons-is {
+        //   background-color: #787efe;
+        //   color: #fff;
+        //   cursor: pointer;
+        //   border: 0 !important;
+
+        //   @media (max-width:768px) {
+        //     padding: 10px !important;
+
+
+        //   }
+        // }
+
+        // .search_input-is {
+        //   background-color: #93AAFD;
+        //   color: #fff;
+
+        //   &::placeholder {
+        //     color: #fff;
+        //   }
+
+        //   @media (max-width:768px) {
+        //     padding: 0 !important;
+
+        //   }
+        // }
+        .fast_search-is {
+          border: 1px solid #869BE7;
+          display: inline;
+          color: #fff;
+          background-color: #93AAFD;
+        }
+      }
+
+      .recent_search-is {
+        .recent_search_box-is {
+          border: 1px solid #e5e5e5;
+          background-color: #fff;
+
+          p {
+            color: #000 !important;
+          }
+
+          .recent_close_icon-is {
+            color: #000;
+          }
+        }
+      }
+
+      .modal_footer-is {
+        border-top: 2px solid #e5e5e5;
+
+        .search_btn-is {
+          background-color: #DFDDFF;
+          color: #6359E9;
+        }
+
+        .clear_btn-is {
+          background-color: #6359E9;
+          color: #fff;
+        }
+      }
+    }
+
+
+
+    .user-tool-item {
+      .tool-btn {
+        color: #333333;
+      }
+
+      .hover-box-container {
+        background-color: #fff;
+
+        .hover-box {
+          background-color: #fff;
+          color: #000;
+
+          .user-info-box {
+            i {
+              color: #6359e9;
+            }
+
+            span {
+              color: #6d6d6d;
+            }
+          }
+
+          .line {
+            background-color: #d6d6d6;
+          }
+        }
+      }
+    }
+  }
+
+  // Search Bar End
+  //
+  // Info Cards Start
+  .info-cards-main {
+    box-shadow: 0px 5px 15px 0px rgba(92, 92, 92, 0.4);
+  }
+
+  // Info Cards End
+  //
+  //PaymentCard Start
+  .payment-card-section {
+    .payment-box {
+      background-color: #fff;
+      box-shadow: 0px 5px 15px 0px rgba(92, 92, 92, 0.4);
+
+      .container {
+        color: #000;
+
+        h5 {
+          border-bottom: 1px solid #000;
+        }
+
+        .card-interface {
+
+          .flip-box-front,
+          .flip-box-back {
+            .card-face-one {
+              .top-of-card {
+                .top-left {
+
+                  // Current Balance word
+                  p {
+                    color: #e3e3e3;
+                  }
+
+                  // Current balance number
+                  .balance {
+                    color: #fff;
+                    font-weight: bolder;
+                  }
+                }
+              }
+            }
+          }
+        }
+
+        // cardi firlat
+        .flip-button-box {
+          .flip-btn {
+            border: 1px dashed #ffe974;
+            background-color: #cfcfcf;
+
+            .circle {
+              background-color: #ffe974;
+
+            }
+          }
+
+          .active-btn {
+            .circle {
+              right: 4px;
+            }
+          }
+        }
+
+        // Idare et ve kocurme et button
+        .pay-butttons-box {
+          button {
+            border: 1px solid #333333;
+            color: #000;
+
+            &:hover {
+              color: #fff;
+              border: none;
+              background: linear-gradient(0deg,
+                  rgba(255, 120, 72, 1) 0%,
+                  rgba(223, 203, 102, 1) 96%);
+            }
+          }
+        }
+      }
+    }
+  }
+
+  //PaymentCard END
+  //
+  // Chat Page Start
+  .chat-page {
+    .chat-page-body {
+      border-radius: 10px;
+
+      .left-col {
+        background-color: #fff;
+
+        .search-bar-chat {
+          .user-icon {
+            color: #333333;
+          }
+
+          .input-group {
+            border-color: #333333;
+
+            span {
+              color: #333333;
+            }
+
+            input {
+              color: #333333;
+
+              &::placeholder {
+                color: #333333;
+              }
+            }
+          }
+        }
+
+        .container {
+          .user-message-bar {
+            .user-icon {
+              color: #333333;
+            }
+
+            .message-box {
+              .text-info {
+                .user-name {
+                  color: #333333;
+                }
+
+                .message-text {
+                  color: #838383;
+                }
+              }
+            }
+          }
+        }
+      }
+
+      .right-col {
+        border-top-right-radius: 10px;
+        border-top-right-radius: 10px;
+        background-color: #f5f5f5;
+      }
+    }
+
+    .modal-content {
+      background-color: #fff;
+
+      .modal-header {
+        h1 {
+          color: #333333 !important;
+        }
+      }
+    }
+  }
+
+  // Chat Sage End
+#api_error{
+  color: #000 !important;
+}
+  //Order Page
+  .order_page-is {
+    h1{
+      color: #000 !important;
+    }
+    p{
+      color: #000 !important;
+    }
+ 
+
+    .free_input_eror{
+      color: #000 !important;
+    }
+    h4 {
+      color: #000 !important;
+    }
+
+    //Orders page  Search box
+    #orders_search_box-is {
+      #search_icon-is {
+        color: #6359e9 !important;
+      }
+
+      input {
+        color: #000 !important;
+
+        &::placeholder {
+          color: #000;
+        }
+      }
+
+      .form-check {
+        label {
+          color: #000;
+        }
+      }
+
+      #filter_btn-is {
+        border: 1px solid #000;
+        color: #000;
+      }
+    }
+
+    // Oreder page table
+    table {
+      // margin: 0 !important;
+
+      tbody {
+        tr {
+          th {
+            background-color: #fff !important;
+            color: #000 !important;
+          }
+
+          td {
+            background-color: #fff !important;
+            color: #000 !important;
+          }
+        }
+      }
+    }
+  }
+  #ordersh2{
+    color: #000 !important;
+  }
+
+}

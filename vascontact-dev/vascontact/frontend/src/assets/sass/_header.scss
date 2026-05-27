@@ -1,0 +1,46 @@
+header {
+  .active {
+    color: $vblue;
+  }
+  ul {
+    padding: 0;
+    i {
+      font-size: 25px;
+      color: $vblue;
+    }
+  }
+  a {
+    font-weight: 500 !important;
+    font-size: 20px !important;
+  }
+}
+
+.animated-color {
+  animation: btncolor 5s infinite linear;
+}
+.animated-color:hover{
+  animation: stopbtnanimation 5s infinite linear;
+  background-color: $vblue;
+  color: #fff;
+}
+@keyframes stopbtnanimation {
+  100%{
+    background-color: $vblue;
+    color: #fff;
+  }
+}
+@keyframes btncolor {
+  0% {
+    background-color: $vblue;
+    color: #fff;
+  }
+  50% {
+    background-color: #fff;
+    color: $vblue;
+    border-color:#fff;
+  }
+  100%{
+    background-color: $vblue;
+    color: #fff;
+  }
+}

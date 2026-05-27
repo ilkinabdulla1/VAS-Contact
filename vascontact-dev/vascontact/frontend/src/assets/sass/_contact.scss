@@ -1,0 +1,22 @@
+.contact {
+    .top-intro{
+        background-image: url('https://cdn.vascontact.com/img/contact-top.png');
+    }
+    h1 {
+      font-weight: bolder;
+    }
+    .left {
+      background-color: $vblue;
+      background-image: url("https://cdn.vascontact.com/img/glob.svg");
+      background-size: cover;
+      // background-position: center;
+      ul {
+        color: #fff;
+        padding: 0px;
+      }
+      i {
+        font-size: 25px;
+        color: #fff;
+      }
+    }
+  }

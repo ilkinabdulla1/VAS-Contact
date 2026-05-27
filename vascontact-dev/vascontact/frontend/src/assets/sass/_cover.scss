@@ -1,0 +1,42 @@
+.login {
+    .top-intro{
+        background-image: url('../img/logincover.jpg');
+    }
+}
+
+.register {
+    .top-intro{
+        background-image: url('../img/registercover.jpg');
+    }
+}
+
+.basket {
+    .top-intro {
+      background-image: url("https://cdn.vascontact.com/img/service-top.png");
+    }
+  }
+  
+
+.account {
+    .top-intro{
+        background-image: url('../img/accountcover.jpg');
+    }
+}
+
+@media (max-width:767px) {
+    .faq-h1{
+        font-size: 40px !important;
+    }
+    .order-logo{
+        width: 200px;
+    }
+    #pdf-start{
+        li{
+            margin: 0px !important;
+        padding: 10px 0px !important;
+        }
+        .or-vc{
+            font-size: 20px !important;
+        }
+    }
+}

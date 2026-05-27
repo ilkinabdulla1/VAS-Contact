@@ -1,0 +1,32 @@
+.halfdoughnt{
+    border-radius: 20px;
+    color: #fff !important;
+    padding: 15px;
+    height: 550px !important;
+
+
+    .halfdoughnt_chart{
+        display: flex;
+        flex-direction: column;
+        justify-content: center !important;
+        align-items: center;
+        @media (max-width:1440px) {
+            height: 420px !important;
+        }
+    }
+}
+
+
+.scale-loader-for-chart-js{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10vh 0;
+}
+
+.chart-js-error{
+    padding: 10vh 0;
+    color: #6FFFC2;
+    text-align: center;
+}
