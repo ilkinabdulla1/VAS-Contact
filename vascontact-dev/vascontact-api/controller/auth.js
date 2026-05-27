@@ -72,13 +72,13 @@ const register = catchAsync(async (req, res, next) => {
       port: 465,
       secure: true,
       auth: {
-        user: "qarayev90anar90@gmail.com",
-        pass: "bixohmjkhggsqtgb",
+        user: "@gmail.com",
+        pass: "",
       },
     });
 
     var mailOptions = {
-      from: "qarayev90anar90@gmail.com",
+      from: "@gmail.com",
       to: email,
       subject: "Welcome to VASCONTACT!",
       text: `${req.body.name},
