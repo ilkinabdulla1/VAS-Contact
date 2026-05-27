@@ -5,7 +5,7 @@ const connectdb = async () => {
     try {
         (async () => {
             await mongoose.connect(
-                "mongodb+srv://vascontact:vas20Contact19.@cluster0.kilrwsq.mongodb.net/vaascontact",
+                "mongodb+srv://",
             );
             console.log("Succesfully connected to mongo db");
         })();
